@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genie90 | BrainGenie</title>
+<meta name="description" content="Genie90 is a 90-day reinforcement programme: prompts, coaching, manager check-ins and a report on what changed.">
+<link rel="icon" href="assets/img/logo.png"><link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<section class="g90"><div class="wrap">
+  <div class="headrow" style="margin-bottom:0"><h1>Genie90 supports your people for 90 days after training.</h1><p class="lead">Participants receive prompts and coaching. Their managers know what to look for. You receive a report on what changed.</p></div>
+  <div class="slider"><label for="day">Drag to move through the 90 days</label><output id="dayout" for="day">Day 1</output><input id="day" type="range" min="1" max="90" value="1"><div class="marks" id="marks"></div></div>
+  <div class="g90main">
+    <div class="scene"><canvas id="g90" role="img" aria-label="A column of ninety plates that fills one plate per day"></canvas></div>
+    <div class="log"><div id="g90card" aria-live="polite"></div><div class="chips" id="skills" role="group" aria-label="Select a skill"></div><div class="chat" id="chat" tabindex="0" aria-label="Sample messages"></div><p class="small">Sample messages, written to show how the programme works.</p></div>
+  </div>
+</div></section>
+<section class="band"><div class="wrap split">
+  <div class="stack"><h2>Why ninety days?</h2><p class="lead">New behaviour is most at risk in the second month, when work gets busy and nobody asks about the training. That is where Genie90 concentrates its coaching.</p></div>
+  <figure class="fade"><svg viewBox="0 0 600 300" role="img" aria-label="Two lines from day 1 to day 90. Without follow-up the line falls quickly. With Genie90 it dips a little and then climbs."><path d="M20 262H580" stroke="#101c1e" stroke-width="1.5"/><path d="M20 70C120 90 150 220 290 236S480 246 580 248" fill="none" stroke="#9db0b1" stroke-width="4"/><path d="M20 70C80 96 110 122 170 112S250 128 320 104S450 60 580 34" fill="none" stroke="#c8411f" stroke-width="5"/><text x="430" y="226">Workshop only</text><text x="352" y="44">With Genie90</text><text x="20" y="288">Day 1</text><text x="530" y="288">Day 90</text></svg><figcaption class="small" style="margin-top:14px">Skills still in use at work. An illustration of the pattern we see, not client data.</figcaption></figure>
+</div></section>
+<section class="band mist"><div class="wrap"><div class="headrow"><h2>What everyone gets out of it</h2></div>
+  <div class="three"><article><h3>The participant</h3><p>One clear commitment, regular prompts and a coach to speak to.</p></article><article><h3>The manager</h3><p>A short list of what to notice, and what to say when they see it.</p></article><article><h3>The HR team</h3><p>A report on who applied what, and what colleagues observed.</p></article></div>
+</div></section>
+<section class="band"><div class="wrap split"><div class="stack"><h2>It works in pieces too</h2><p class="lead">Anthology’s first-time managers completed a 30-day version, with coaching and a review with their own managers at the end of the month.</p><a class="btn" href="stories.html#anthology">Read the Anthology case study</a></div>
+  <p class="giant"><b>30%</b>rise in employee satisfaction in the post-training survey</p></div></section>
+</main>
+<footer id="foot"></footer>
+<script type="module" src="js/site.js"></script><script type="module" src="js/genie90.js"></script>
+</body></html>

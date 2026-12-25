@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | BrainGenie</title>
+<meta name="description" content="BrainGenie was founded in Chennai by Mohanapriyaa and Ranjani Pandian to make corporate training practical and measurable.">
+<link rel="icon" href="assets/img/logo.png"><link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<section class="abouthero"><div class="wrap"><div class="stack">
+  <h1>Founded on one principle: people learn by doing.</h1>
+  <p class="lead">Mohanapriyaa and Ranjani Pandian started BrainGenie in Chennai in <span data-fact="founded"></span>. The company now has <span data-fact="trainers"></span> trainers and coaches, and has trained <span data-fact="minds"></span> people.</p>
+  <div class="row"><a class="btn" href="#founders">Meet the founders</a><a class="more" href="#board">Try the decision simulation</a></div>
+</div><img src="assets/img/founders-together.png" alt="Founders Mohanapriyaa and Ranjani Pandian at a desk" width="1100" height="560"></div></section>
+<section class="band" id="founders"><div class="wrap"><div class="headrow"><h2>The founders</h2></div><div class="founders" id="founder-cards"></div></div></section>
+<section class="band dark"><div class="wrap nums"><p><b data-fact="minds"></b>people trained</p><p><b data-fact="sessions"></b>programmes delivered</p><p><b data-fact="industries"></b>industries served</p><p><b data-fact="trainers"></b>trainers and coaches</p></div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap"><div class="headrow" style="margin-bottom:0"><h2>The rooms we have worked in</h2><p class="lead">Conference halls, factory training centres and client offices. Select a photograph to bring it forward.</p></div></div>
+  <div class="wall"><div class="scene"><canvas id="wall" role="img" aria-label="Seven photographs from BrainGenie programmes, hung at different depths"></canvas></div></div></section>
+<section class="band" style="padding-bottom:clamp(28px,3vw,48px)"><div class="wrap"><div class="headrow" style="margin-bottom:0"><h2>Make the decisions your managers face</h2><p class="lead">A short simulation built from problems our clients bring to us. It ends with the plan we would recommend.</p></div></div></section>
+<section id="board" aria-label="Decision simulation"><div class="scene"><canvas id="board-canvas" role="img" aria-label="A stone board with metal pieces, a die and a trophy"></canvas></div>
+  <div class="boardui"><h2>Decision simulation</h2><div class="track"><i id="board-progress"></i></div><div id="board-card" aria-live="polite"></div><button class="btn" id="roll" hidden>Roll the die</button></div></section>
+</main>
+<footer id="foot"></footer>
+<script type="module" src="js/site.js"></script><script type="module" src="js/about.js"></script><script type="module" src="js/board.js"></script>
+</body></html>

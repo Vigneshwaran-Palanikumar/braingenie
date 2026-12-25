@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | BrainGenie</title>
+<meta name="description" content="Request a free diagnostic consultation with BrainGenie, or enquire about partnerships.">
+<link rel="icon" href="assets/img/logo.png"><link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<section class="contact"><div class="cpanel"><h1>Tell us what you need.</h1><p class="lead">The first diagnostic consultation is free.</p>
+<form class="form" id="contact"><label>Name<input name="name" id="c-name" required autocomplete="name"></label><label>Work email<input name="email" id="c-email" type="email" required autocomplete="email"></label><label>Company (optional)<input name="company" id="c-company" autocomplete="organization"></label><label>Phone (optional)<input name="phone" id="c-phone" type="tel" autocomplete="tel"></label><label class="full">Regarding<select name="topic" id="c-topic"><option>Diagnostic consultation</option><option>Corporate training</option><option>Leadership coaching</option><option>Corporate event</option><option>GameShop for trainers</option><option>Partnership</option><option>Investor or media enquiry</option></select></label><label class="full">Message<textarea name="message" id="c-message" required></textarea></label><div class="full row"><button class="btn">Send enquiry</button><span id="c-hint" class="small"></span></div></form>
+<div id="c-done" role="status"></div></div>
+<div class="cside"><div class="scene"><canvas id="emblem" role="img" aria-label="A metal sculpture of three rings around a copper sphere"></canvas></div><address id="c-info"></address></div></section>
+</main>
+<footer id="foot"></footer>
+<script type="module" src="js/site.js"></script><script type="module" src="js/contact.js"></script>
+</body></html>

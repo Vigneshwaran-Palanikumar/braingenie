@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gamification | BrainGenie</title>
+<meta name="description" content="Try four short BrainGenie simulations: sales pressure, silos, leadership style and a knowledge check. Learn about GameShop.">
+<link rel="icon" href="assets/img/logo.png"><link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<section class="hero"><div class="scene"><canvas id="pieces" role="img" aria-label="Metal and stone game pieces floating among photographs from workshops"></canvas></div><div class="wrap stack">
+  <h1>Simulations let people practise before it counts.</h1>
+  <p class="lead">A well-designed game puts people in a realistic situation, asks them to decide, and shows the consequence at once. Try four of ours, about two minutes each.</p>
+  <div class="row"><a class="btn" href="#cooker">Start the first simulation</a><button class="btn ghost" id="stir">Spin the pieces</button></div>
+</div></section>
+<section class="band" id="cooker"><div class="wrap sim">
+  <div class="scene"><canvas id="gauge" role="img" aria-label="A pressure gauge that rises as the customer loses patience"></canvas></div>
+  <div class="say" aria-live="polite"><h2>Pressure Cooker</h2><p class="lead">Handle six customer objections before the pressure reaches 100. It rises while you think.</p><p class="small">Based on the Sales Pressure Cooker we ran for India Cements Capital.</p><button class="btn" id="go">Start</button></div>
+</div></section>
+<section class="band mist" id="silos"><div class="wrap sim">
+  <div class="stack"><h2>Silo Breaker</h2><p class="lead">Nine departments, some closed off. Opening one also changes its neighbours. Connect all nine.</p><p id="silo-info" aria-live="polite"></p><div class="keys" id="silo-keys"></div><div class="row"><button class="btn" id="silo-new">New puzzle</button><a class="more" href="stories.html#silos">See the client programme</a></div></div>
+  <div class="scene"><canvas id="blocks" role="img" aria-label="Nine department blocks that connect as they open"></canvas></div>
+</div></section>
+<section class="band" id="styles"><div class="wrap sim">
+  <div class="scene"><canvas id="columns" role="img" aria-label="Four metal columns that rise with your answers"></canvas></div>
+  <div><h2>Your leadership style</h2><div id="style" aria-live="polite"></div></div>
+</div></section>
+<section class="band mist" id="trivia-band"><div class="wrap sim">
+  <div><h2>Knowledge check</h2><div id="trivia" aria-live="polite"></div></div>
+  <div class="scene"><canvas id="dial" role="img" aria-label="A metal dial divided into question topics"></canvas></div>
+</div></section>
+<section class="band" id="gameshop"><div class="wrap split">
+  <div class="stack"><h2>GameShop: a two-day workshop for trainers</h2><p class="lead">For trainers and L&amp;D teams who want to design their own learning games.</p><ul class="ticks"><li>Experience and analyse ten types of games</li><li>Take home ready-made games, templates and icebreakers</li><li>Learn a three-step method for designing new ones</li></ul>
+  <a class="btn" href="contact.html" data-note="I would like to join the next GameShop.">Register interest</a></div>
+  <div class="pair"><figure><img src="assets/img/gameshop-mumbai.jpg" alt="GameShop participants on stage" loading="lazy"><figcaption>GameShop, Mumbai</figcaption></figure><figure><img src="assets/img/gameshop-bangalore.jpg" alt="GameShop participants outside the venue" loading="lazy" style="object-position:50% 58%" ><figcaption>GameShop, Bangalore, August 2024</figcaption></figure></div>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<script type="module" src="js/site.js"></script><script type="module" src="js/arcade.js"></script>
+</body></html>
